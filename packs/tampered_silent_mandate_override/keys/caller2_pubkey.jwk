@@ -1,0 +1,7 @@
+{
+  "crv": "Ed25519",
+  "kid": "SKoCbopJDfDZWh25oNesTEwCFjG49WH6w_OYnB_WBnM",
+  "kty": "OKP",
+  "role": "payment_caller",
+  "x": "62VKvKTtNlRb7TrWdcQPA4iFYpKK3inZySmuc9uCqes"
+}

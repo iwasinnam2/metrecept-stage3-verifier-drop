@@ -1,0 +1,7 @@
+{
+  "crv": "Ed25519",
+  "kid": "3YNZoNEgCkC1y3FCujzPZ_W1lTVW4zRksAYYxtYmHHY",
+  "kty": "OKP",
+  "role": "insured_mandate_authority",
+  "x": "CbQsjzkcvzcJtEHTcTZZUGVymTpQm98MxxO3_AHBH0I"
+}

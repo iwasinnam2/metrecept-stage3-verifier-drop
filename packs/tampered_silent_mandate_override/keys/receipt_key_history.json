@@ -1,0 +1,37 @@
+{
+  "keys": [
+    {
+      "active_from_utc": "2026-12-18T00:00:00Z",
+      "jwk": {
+        "crv": "Ed25519",
+        "kid": "p74huGU3aIicJ2KVNnrkJHpQ36k0l2bImpoe1AytjOo",
+        "kty": "OKP",
+        "role": "receipt_signer",
+        "x": "I7leivUBlpCMqFNCNL21jyu8bPn4AFywo-O395tUt2g"
+      },
+      "key_seq": 1,
+      "next_kid_sha256": "3685284e29fa5806c9345dde1e82fba54f0623113f09c0f4c87f78b1636959e0",
+      "retired_at_utc": "2026-12-18T06:00:00Z",
+      "revoked_at_utc": null,
+      "status": "retired",
+      "suspected_compromise_utc": null
+    },
+    {
+      "active_from_utc": "2026-12-18T06:00:00Z",
+      "jwk": {
+        "crv": "Ed25519",
+        "kid": "mK3_8WFuilfPyCzcPfeYfgGJ9F4QSDnB_fKkrTtJ5yQ",
+        "kty": "OKP",
+        "role": "receipt_signer",
+        "x": "K2AJP0VSVgBUiOEwqCC0QsUTK3ZkkZURan7PU_bEIbY"
+      },
+      "key_seq": 2,
+      "next_kid_sha256": "cd6a576fee30275c501cd162c024afd49a073ea3c15f7b6c16b30147812978f9",
+      "retired_at_utc": null,
+      "revoked_at_utc": null,
+      "status": "active",
+      "suspected_compromise_utc": null
+    }
+  ],
+  "tenant_sha256": "ddb69283df3c4a729b7cabb362ee28a4ecc7734dd7ac540ac691d746c94810f2"
+}

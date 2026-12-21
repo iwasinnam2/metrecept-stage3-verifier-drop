@@ -1,0 +1,113 @@
+{
+  "artifacts": [
+    {
+      "kind": "jwks",
+      "path": "jwks.json",
+      "sha256": "bf0fa1e51bbe34592bb403665a964fa6a5ddf5caa5b99330076774ba46955943"
+    },
+    {
+      "kind": "attest_pubkey",
+      "path": "keys/attest_pubkey.jwk",
+      "sha256": "ef6bd53952b7bc2cb7d297fd9b623b5d3b6b54583b07b76e30882d33101e5047"
+    },
+    {
+      "kind": "caller2_pubkey",
+      "path": "keys/caller2_pubkey.jwk",
+      "sha256": "5c8ce197b63b718f6684ebe53e434483ae10b828567bca200dc1835dfaa38ebf"
+    },
+    {
+      "kind": "mandate_pubkey",
+      "path": "keys/insured_mandate_pubkey.jwk",
+      "sha256": "5e2bb0712b004c1d8fc7290e576ad4cde7b2a413fffac0ac103d0b5ccb16f55c"
+    },
+    {
+      "kind": "receipt_key_history",
+      "path": "keys/receipt_key_history.json",
+      "sha256": "3ea92347a504fecd7f92c10a2b99682b359b4efb0fe3463bb33d82b2670de794"
+    },
+    {
+      "kind": "witness_pubkey",
+      "path": "keys/witness_pubkey.jwk",
+      "sha256": "43497b6fb1f56afde63548dc7855e8347a103f82b73a77583d4cf5fbd19879bc"
+    },
+    {
+      "kind": "mandate",
+      "path": "mandate.json",
+      "sha256": "b34c5b5f2ab3fbc05c7a23562cb764b7ababc62ca79d6f2fcdf486201b533a21"
+    },
+    {
+      "kind": "mandate_version_doc",
+      "path": "mandate/mandate_0001.json",
+      "sha256": "b34c5b5f2ab3fbc05c7a23562cb764b7ababc62ca79d6f2fcdf486201b533a21"
+    },
+    {
+      "kind": "mandate_version_signature",
+      "path": "mandate/mandate_0001.jws",
+      "sha256": "e41c2dfa43244553d7803704feea39ca90597265fdbb3a20dddcb422bb687b94"
+    },
+    {
+      "kind": "mandate_version_doc",
+      "path": "mandate/mandate_0002.json",
+      "sha256": "a305cb251f4d5ba41197107d860a9e8ddc9359159113267ec5d9323b8c0ae554"
+    },
+    {
+      "kind": "mandate_version_signature",
+      "path": "mandate/mandate_0002.jws",
+      "sha256": "62e5d5e44252de2aaa90f66cb1b92e7da8b15917a392f9860ada69ee623eb8ed"
+    },
+    {
+      "kind": "notebook_entry",
+      "path": "notebook/00000001.jws",
+      "sha256": "912f1929726679d15cafada796010b0c5b6717599e09630349c18fb59a40f4ff"
+    },
+    {
+      "kind": "notebook_entry",
+      "path": "notebook/00000002.jws",
+      "sha256": "a1c5f798692300b0ae4864eab89d8182cd5d8f56830edd4077921431ed06618c"
+    },
+    {
+      "kind": "notebook_entry",
+      "path": "notebook/00000003.jws",
+      "sha256": "2db3b4d0c9cfa99b53501f23fb68d394f580484475bfc4c56c1c6fd8485a1306"
+    },
+    {
+      "kind": "notebook_entry",
+      "path": "notebook/00000004.jws",
+      "sha256": "e3e31a9928315d897f80f2e547cfac44fa2c66fac956d3d6bea9855b24083455"
+    },
+    {
+      "kind": "stub_anchor",
+      "path": "stubs/2026-12-18T04Z.anchor.json",
+      "sha256": "a391f8dd4242328f02e2666f195b7bfd0c27a5312819e0eb86d7c205545418cf"
+    },
+    {
+      "kind": "hourly_stub",
+      "path": "stubs/2026-12-18T04Z.jws",
+      "sha256": "4c4b1d502d8aa82f4f5393bdfe8bd87ce25b9f288b097e53fae9044ed3eade60"
+    },
+    {
+      "kind": "stub_anchor",
+      "path": "stubs/2026-12-18T05Z.anchor.json",
+      "sha256": "be546ecc5921e01d2292028717ba2b759e6983f6cabe31b7bbf3d0b87e6963f2"
+    },
+    {
+      "kind": "hourly_stub",
+      "path": "stubs/2026-12-18T05Z.jws",
+      "sha256": "13f9742faa8ffe2b5691cb27d01cf681a5a7c3142d9135b3b53308f16b348415"
+    },
+    {
+      "kind": "stub_anchor",
+      "path": "stubs/2026-12-18T06Z.anchor.json",
+      "sha256": "64f0ac8a5b6e6dfd7e0dbe27664784380b03bf63cb0039d48d519844c11a96db"
+    },
+    {
+      "kind": "hourly_stub",
+      "path": "stubs/2026-12-18T06Z.jws",
+      "sha256": "c65570ed7d7b03e91955d5c1b001f07cd115c381deb034b50a174683482f109d"
+    }
+  ],
+  "fixture_note": "SYNTHETIC LOCAL SANDBOX FIXTURE (Fix #4). Keys, stubs and external anchor timestamps are synthetic local sandbox fixtures; no Bitcoin block 980,627 claim is made. Private seeds are held outside the repo and never enter the pack. Chain digest = SHA-256 of exact compact JWS bytes (stripped).",
+  "kind": "metrecept_stage2_pack_manifest",
+  "synthetic_fixture": true,
+  "v": 1
+}

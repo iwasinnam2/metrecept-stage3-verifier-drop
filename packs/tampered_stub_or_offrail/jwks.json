@@ -1,0 +1,16 @@
+{
+  "keys": [
+    {
+      "crv": "Ed25519",
+      "kid": "wYZ9LsDWFR5Av6tCqhlk7AgfptHG7Ch_4dbCDDQQO8s",
+      "kty": "OKP",
+      "x": "hO48xtwzTKNNo28w_3DoBikAAlYJnf4_LCneJCakwls"
+    },
+    {
+      "crv": "Ed25519",
+      "kid": "GvWwq2Kny2vcwNKtoTY-9-dgx_nlEdmQdvKetYUACHk",
+      "kty": "OKP",
+      "x": "L0U_5hoscSaELATf6KRNR8Ovx_7F068Ia-qMXvAhiHA"
+    }
+  ]
+}

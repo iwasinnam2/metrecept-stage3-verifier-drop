@@ -1,0 +1,18 @@
+{
+  "aggregate_cap": "not_declared",
+  "approved_payees": [
+    "payee_north",
+    "payee_quay",
+    "payee_lumen"
+  ],
+  "approver": {
+    "authority_basis": "self_asserted",
+    "label": "CFO"
+  },
+  "authority_note": "Synthetic Stage 3 mandate fixture. Self-asserted; no real authority evidenced.",
+  "currency": "GBP",
+  "kind": "supplier_payment_mandate",
+  "mandate_id": "md_stage3_01",
+  "per_payment_cap": "10000.00",
+  "v": 1
+}

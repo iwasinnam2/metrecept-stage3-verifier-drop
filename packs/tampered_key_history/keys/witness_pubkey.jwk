@@ -1,0 +1,7 @@
+{
+  "crv": "Ed25519",
+  "kid": "wYZ9LsDWFR5Av6tCqhlk7AgfptHG7Ch_4dbCDDQQO8s",
+  "kty": "OKP",
+  "role": "independent_witness",
+  "x": "hO48xtwzTKNNo28w_3DoBikAAlYJnf4_LCneJCakwls"
+}
